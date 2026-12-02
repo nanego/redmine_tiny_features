@@ -57,6 +57,7 @@ module RedmineTinyFeatures
       require_relative 'issue_priority_patch'
       require_relative 'enumerations_helper_patch'
       require_relative 'enumerations_controller_patch'
+      require_relative 'wiki_macros'
     end
   end
 end

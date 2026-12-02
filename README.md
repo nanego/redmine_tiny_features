@@ -31,6 +31,7 @@ Here is a complete list of the features:
 * **Gantt chart: collapse at the project level** by default when there are many projects
 * Add **quick search bar** to /users page *
 * Add a configurable **Reply-To address** to outgoing emails
+* Add an optional **`{{html}}` wiki macro** inserting raw HTML in wiki pages (disabled by default)
 
 ## Test status
 

@@ -165,8 +165,7 @@ function addSelect2ToSelectTagsForTinyFeatures() {
   $(document).ready(function(){
     if (((typeof $().select2) === 'function') && useRedminePluginSelect2() ) {
       $('#filters select.value').select2({
-        containerCss: {width: '300px', minwidth: '300px'},
-        width: 'style'
+        width: '300px'
       });
       updateSelect2ForElements();
     }
@@ -175,8 +174,7 @@ function addSelect2ToSelectTagsForTinyFeatures() {
 
 function setConfigurationForSelect2(element, url) {
   element.select2({
-    containerCss: {width: '268px', minwidth: '268px'},
-    width: 'style',
+    width: '268px',
     tags: false,
     language: {
         noResults: function () {

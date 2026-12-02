@@ -113,6 +113,24 @@
   <% end %>
 </p>
 
+<hr>
+
+<p>
+  <%= label_tag '', { style: 'width: auto;' } do %>
+    <% if RedmineTinyFeatures::WikiMacros.provided_by_scn? %>
+      <%= check_box_tag "settings[html_macro_in_wiki]", '1', false, disabled: true %>
+    <% else %>
+      <%= check_box_tag "settings[html_macro_in_wiki]", '1', Setting["plugin_redmine_tiny_features"]["html_macro_in_wiki"] == '1' %>
+    <% end %>
+    <%= l("setting_html_macro_in_wiki") %>
+  <% end %>
+  <% if RedmineTinyFeatures::WikiMacros.provided_by_scn? %>
+    <em class="info"><%= l("text_html_macro_in_wiki_provided_by_scn") %></em>
+  <% else %>
+    <em class="info"><%= l("text_html_macro_in_wiki_info") %></em>
+  <% end %>
+</p>
+
 <%= javascript_tag do %>
   $(function() {
   if ((typeof $().select2) === 'function') {

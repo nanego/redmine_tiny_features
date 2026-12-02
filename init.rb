@@ -28,7 +28,8 @@ Redmine::Plugin.register :redmine_tiny_features do
              'display_all_users_in_author_filter': '0',
              'collapse_gantt_chart_at_project_level': '0',
              'users_quick_search': '1',
-             'reply_to_address': ''
+             'reply_to_address': '',
+             'html_macro_in_wiki': '0'
            }
 end
 

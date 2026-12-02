@@ -47,3 +47,8 @@ en:
   label_tiny_features_users_quick_search: "Users quick search (/users page)"
   setting_reply_to_address: "Reply-To address for outgoing emails"
   text_reply_to_address_info: "Replies to emails sent by Redmine will go to this address. Leave blank to reply to the emission address."
+  setting_html_macro_in_wiki: "Enable the {{html}} macro in wiki pages"
+  text_html_macro_in_wiki_info: "The macro content is inserted as is, including JavaScript: anyone allowed to edit a wiki can then run code in readers' browsers."
+  text_html_macro_in_wiki_provided_by_scn: "The {{html}} macro is already provided by the SCN plugin, which takes precedence."
+  error_html_macro_disabled: "the html macro is not enabled on this instance"
+  error_html_macro_outside_wiki: "the html macro can only be used in wiki pages"
