@@ -37,11 +37,11 @@ Here is a complete list of the features:
 
 | Plugin branch | Redmine Version | Test Status       |
 |---------------|-----------------|-------------------|
-| master        | 6.1.6           | [![6.1.6][2]][5]  |
-| master        | 7.0.3           | [![7.0.3][1]][5]  |
+| master        | 6.1.7           | [![6.1.7][2]][5]  |
+| master        | 7.0.4           | [![7.0.4][1]][5]  |
 | master        | master          | [![master][3]][5] |
 
-[1]: https://github.com/nanego/redmine_tiny_features/actions/workflows/7_0_3.yml/badge.svg
-[2]: https://github.com/nanego/redmine_tiny_features/actions/workflows/6_1_6.yml/badge.svg
+[1]: https://github.com/nanego/redmine_tiny_features/actions/workflows/7_0_4.yml/badge.svg
+[2]: https://github.com/nanego/redmine_tiny_features/actions/workflows/6_1_7.yml/badge.svg
 [3]: https://github.com/nanego/redmine_tiny_features/actions/workflows/master.yml/badge.svg
 [5]: https://github.com/nanego/redmine_tiny_features/actions
